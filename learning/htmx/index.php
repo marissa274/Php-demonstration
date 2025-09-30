@@ -20,7 +20,7 @@
      </h1>
      <button HX-get="./random.php"
       hx-target="next p > span"
-      hx-trigger="load, click"
+      hx-trigger="load, click  delay:500ms"
        hx-swap="innerHTML">
         Generate number </button>
 
