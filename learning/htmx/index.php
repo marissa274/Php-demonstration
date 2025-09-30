@@ -7,12 +7,24 @@
     <title>Document</title>
 </head>
 <body>
-    <h1 id="page-title"> HTMX</h1>
+    <h1> HTMX</h1>
     <button 
     hx-get="./click.php" 
-    hx-target= "#page-title"
+    hx-target= "previous h1"
      hx-swap="innerHTML">
      Click me</button>
-     
+
+
+     <h1>
+        Random
+     </h1>
+     <button HX-get="./random.php"
+      hx-target="next p > span"
+      hx-trigger="load, click"
+       hx-swap="innerHTML">
+        Generate number </button>
+
+     <p>Nombre: <span></span></p>
+
 </body>
 </html>
