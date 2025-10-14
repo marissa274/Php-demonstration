@@ -26,5 +26,16 @@
 
      <p>Nombre: <span></span></p>
 
+     <h1>Formulaire</h1>
+     <form hx-post="./login.php" hx-trigger="submit "hx-target="nextt">
+       <label for="username">Nom d'utilisateur :</label>
+        <input  type="text" name="username" id="username" placeholder="bob">
+
+        <label for="password">Mot de passe :</label>
+        <input type="password" name="password" id="password" placeholder="****">
+
+        <button type="submit">Envoyer</button>
+     </form>
+
 </body>
 </html>
